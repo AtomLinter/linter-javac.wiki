@@ -1,0 +1,1 @@
+`linter-javac` is crafted with :heart: and :beer: by our [contributors](https://github.com/AtomLinter/linter-javac/graphs/contributors). Earn :+1: by supporting us with use, feedback, issues or codelines!
