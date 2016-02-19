@@ -1,3 +1,5 @@
+Here you find some useful information - feel free to improve.
+
 ## News :postal_horn:
 
 We're planning a rewrite of 'linter-javac' in ECMAScript - leave some :thought_balloon: ➜ [ISSUE #76][rewrite-issue] :tada:
