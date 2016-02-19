@@ -6,7 +6,7 @@ this should output something like
 
     javac 1.8.0_74
 
-### Which `javac` is being called?
+#### Which `javac` is being called?
 
 If you'd like to find out which `javac` is being called, you can use
 
@@ -18,7 +18,7 @@ on *ix and
 
 on windows.
 
-### Which `javac`-executables are available to me?
+#### Which `javac`-executables are available to me?
 
 You can search for all available javac-executables by invoking
 
