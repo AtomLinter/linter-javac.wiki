@@ -1,6 +1,6 @@
-## News
+## News :postal_horn:
 
-
+We're planning a rewrite of 'linter-javac' in ECMAScript - leave some :thought_balloon: ➜ [ISSUE #76][rewrite-issue] :tada:
 
 ## Configuration Settings
 
@@ -12,3 +12,6 @@
 
 [[How to find out if my Java-environment is properly working for linter-javac?]]  
 [[How to configure linter-javac (and its classpath-settings) per project?]]
+
+
+[rewrite-issue]: https://github.com/AtomLinter/linter-javac/issues/76
