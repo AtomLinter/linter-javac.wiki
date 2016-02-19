@@ -1,4 +1,4 @@
-Default: ``  
+Default: `<<empty>>`  
 Type: `string`  
 
 
