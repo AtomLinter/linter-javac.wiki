@@ -11,3 +11,5 @@ For example, you're the `-d` option to cache the class-files in `C:\class-cache`
     C:\class-cache
 
 as additional Classpath-setting. This example fits to the win32-platform.
+
+> **Please notice** that placeholders (like `~`) may **not** work, you need to use absolute and full paths.
