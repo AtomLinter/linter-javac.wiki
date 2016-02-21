@@ -9,6 +9,8 @@ We're planning a rewrite of 'linter-javac' in ECMAScript - leave some :thought_b
 [[javacExecutablePath]] - Path to your `javac`-executable, will be called to lint  
 [[additionalClasspaths]] - Additional Classpaths, will be merged into additional classpath-settings  
 [[additionalJavacOptions]] - Additional Javac Options, will be inserted into the javac-call  
+[[classpathFilename]] - The Classpath-Filename, will be used to identify our classpath-files
+[[javacArgsFilename]] - An Additional Javac Argsfile, will be appended to the javac-call 
 
 ## Frequently Asked Questions
 
