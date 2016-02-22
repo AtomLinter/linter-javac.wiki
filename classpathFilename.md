@@ -25,7 +25,6 @@ Project may also consist of multiple small modules that each have their own clas
       /lib
       /module1
         /classes
-        /lib
         /src
         .javac-classpath
         .javac-args
@@ -42,7 +41,7 @@ Project may also consist of multiple small modules that each have their own clas
 
 .javac-classpath
 
-    ./classes:./lib:../lib
+    ./classes:../lib
 
 .javac-args
 
@@ -52,7 +51,7 @@ Project may also consist of multiple small modules that each have their own clas
 
 .javac-classpath
 
-    ./classes:./lib:../module1/classes:../lib
+    ./classes:./lib:../lib:../module1/classes
 
 .javac-args
 
