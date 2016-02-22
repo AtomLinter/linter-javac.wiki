@@ -1,8 +1,10 @@
 # Settings
 
-With the classpathFilename setting you can change the default .classpath filename to something else. This is useful option if bump into conflicts with Eclipse users, since Eclipse uses different format for its .classpath files. Typical example of .classpath file contents
+With the classpathFilename setting you can change the default .classpath filename to something else. This is useful option if bump into conflicts with Eclipse users, since Eclipse uses different format for its .classpath files. Typical example of .classpath file contents:
 
     ./classes:./lib
+
+NOTE: In Windows you should use ; as classpath separator.
 
 Additionally with javacArgsFilename settings you can define filename for a [javac argsfile](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/javac.html#BHCCFGCD). Contents of the argfile are passed to javac as arguments. Note that if you define javacArgsFilename setting, it MUST be located alongside with the .classpath file in the same directory. Typical example of argsfile contents:
 
@@ -14,8 +16,8 @@ Project may also consist of multiple small modules that each have their own clas
 
 ## Settings
 
-* classpathFilename=.javac-classpath
-* javacArgsFilename=.javac-args
+* classpathFilename: .javac-classpath
+* javacArgsFilename: .javac-args
 
 ## Project directory contents
 
