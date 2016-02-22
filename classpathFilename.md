@@ -1,6 +1,6 @@
 # Settings
 
-With the classpathFilename setting you can change the default .classpath filename to something else. This is useful option if bump into conflicts with Eclipse users, since Eclipse uses different format for its .classpath files. Typical example of .classpath file contents:
+With the classpathFilename setting you can change the default .classpath filename to something else. This is useful option if you bump into conflicts with Eclipse users, since Eclipse uses .classpath files in Eclipse specific format. Typical example of .classpath file contents:
 
     ./classes:./lib
 
