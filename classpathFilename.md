@@ -26,14 +26,14 @@ Project may also consist of multiple small modules that each have their own clas
       /module1
         /classes
         /src
-        .javac-classpath
         .javac-args
+        .javac-classpath
       /module2
         /classes
         /lib
         /src
-        .javac-classpath
         .javac-args
+        .javac-classpath
 
 ## File contents
 
