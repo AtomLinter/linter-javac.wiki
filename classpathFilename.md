@@ -8,7 +8,9 @@ NOTE: In Windows you should use ; as classpath separator.
 
 Additionally with javacArgsFilename settings you can define filename for a [javac argsfile](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/javac.html#BHCCFGCD). Contents of the argfile are passed to javac as arguments. Note that if you define javacArgsFilename setting, it MUST be located alongside with the .classpath file in the same directory. Typical example of argsfile contents:
 
-    -d ./classes -encoding ISO-8859-1
+    -d ./classes
+    -parameters
+    -encoding ISO-8859-1
 
 # Multiple classpaths
 
@@ -46,6 +48,7 @@ Project may also consist of multiple small modules that each have their own clas
 .javac-args
 
     -d ./classes
+    -parameters
 
 ### Module2
 
@@ -56,3 +59,4 @@ Project may also consist of multiple small modules that each have their own clas
 .javac-args
 
     -d ./classes
+    -parameters
