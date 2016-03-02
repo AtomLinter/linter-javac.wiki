@@ -1,4 +1,4 @@
-Type: `boolean`
+Type: `boolean`  
 Default: `false`
 
 ## Description
